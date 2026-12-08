@@ -1,4 +1,13 @@
-# Local AI Bridge
+# Local AI Bridge — Home Assistant Integration
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-custom%20integration-41BDF5) ![python](https://img.shields.io/badge/python-async-blue) ![version](https://img.shields.io/badge/version-0.1.0-lightgrey)
+
+> Connects Home Assistant **Assist** to any self-hosted AI backend over HTTP — so your voice assistant can use a local LLM instead of the cloud.
+
+Built as the glue layer for my [Ultron](https://github.com/robertogeffrard/ultron) local voice assistant.
+
+**Highlights:** async `aiohttp` client · UI config flow (no YAML) · implements Home Assistant's `ConversationEntity` API · zero third-party requirements.
+
 
 Local AI Bridge is a Home Assistant custom integration that lets Assist send conversation requests to your own AI backend over HTTP.
 
@@ -65,7 +74,7 @@ config/custom_components/
 
 4. Add the **Local AI Bridge** integration.
 
-5. Enter the URL of your backend. (http://YOUR_IPV4_:8000)
+5. Enter the URL of your backend. (e.g. `http://<your-server-ip>:8000`)
 
 Example:
 
